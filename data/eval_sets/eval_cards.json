@@ -1,0 +1,1922 @@
+[
+ {
+  "id": "86274272",
+  "image_id": "86274272",
+  "name": "Ritual Beast Ulti-Apelio",
+  "type": "Fusion Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "41619242",
+  "image_id": "41619242",
+  "name": "Scareclaw Straddle",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "3573512",
+  "image_id": "3573512",
+  "name": "Swordsman of Landstar",
+  "type": "Normal Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "60071928",
+  "image_id": "60071928",
+  "name": "Righty Driver",
+  "type": "Tuner Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "7602840",
+  "image_id": "7602840",
+  "name": "UFOroid",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "72402069",
+  "image_id": "72402069",
+  "name": "D/D/D Super Doom King Bright Armageddon",
+  "type": "Synchro Pendulum Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "48605591",
+  "image_id": "48605591",
+  "name": "Terminal World NEXT",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "52624755",
+  "image_id": "52624755",
+  "name": "Peten the Dark Clown",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "57839750",
+  "image_id": "57839750",
+  "name": "Mother Grizzly",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "18168997",
+  "image_id": "18168997",
+  "name": "Darklord Nergal",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "62403074",
+  "image_id": "62403074",
+  "name": "Rhaimundos of the Red Sword",
+  "type": "Normal Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "50470982",
+  "image_id": "50470982",
+  "name": "The Paths of Destiny",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "62017867",
+  "image_id": "62017867",
+  "name": "Superheavy Samurai Gigagloves",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "41382147",
+  "image_id": "41382147",
+  "name": "Rallis the Star Bird",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "72291412",
+  "image_id": "72291412",
+  "name": "D/D Necro Slime",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "86361354",
+  "image_id": "86361354",
+  "name": "Tribe-Shocking Virus",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "4008212",
+  "image_id": "4008212",
+  "name": "Break the Destiny",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "50412166",
+  "image_id": "50412166",
+  "name": "Charm of Shabti",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "94046012",
+  "image_id": "94046012",
+  "name": "Orcust Brass Bombard",
+  "type": "Tuner Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "94861297",
+  "image_id": "94861297",
+  "name": "The Forceful Checkpoint",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "433377",
+  "image_id": "433377",
+  "name": "Blitzclique - Steppleader",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "63086455",
+  "image_id": "63086455",
+  "name": "Terrors of the Overroot",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "31314549",
+  "image_id": "31314549",
+  "name": "Raidraptor - Singing Lanius",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "67926903",
+  "image_id": "67926903",
+  "name": "CXyz Barian Hope",
+  "type": "XYZ Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "20765952",
+  "image_id": "20765952",
+  "name": "Mask of Dispel",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "85766789",
+  "image_id": "85766789",
+  "name": "Crystal Boon",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "36625827",
+  "image_id": "36625827",
+  "name": "Destiny HERO - Dread Servant",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "20368763",
+  "image_id": "20368763",
+  "name": "Mecha Phantom Beast Harrliard",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "71930383",
+  "image_id": "71930383",
+  "name": "Patroid",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "54656181",
+  "image_id": "54656181",
+  "name": "Colonel on C-String",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "64911387",
+  "image_id": "64911387",
+  "name": "Materiactor Zeptwing",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "22657402",
+  "image_id": "22657402",
+  "name": "Isolde, Belle of the Underworld",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "94092230",
+  "image_id": "94092230",
+  "name": "Steelswarm Hercules",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "7987191",
+  "image_id": "7987191",
+  "name": "Borreload Riot Dragon",
+  "type": "Ritual Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "28754338",
+  "image_id": "28754338",
+  "name": "Legendary Atlantean Tridon",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "44789585",
+  "image_id": "44789585",
+  "name": "Naturia Beans",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "58582979",
+  "image_id": "58582979",
+  "name": "Defrag Dragon",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "284224",
+  "image_id": "284224",
+  "name": "Dual Avatar - Empowered Mitsu-Jaku",
+  "type": "Fusion Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "15397015",
+  "image_id": "15397015",
+  "name": "Inspector Boarder",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "14920218",
+  "image_id": "14920218",
+  "name": "Oafdragon Magician",
+  "type": "Pendulum Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "9765723",
+  "image_id": "9765723",
+  "name": "Dark Contract with the Witch",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "49513164",
+  "image_id": "49513164",
+  "name": "Invoked Raidjin",
+  "type": "Fusion Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "37256334",
+  "image_id": "37256334",
+  "name": "Performapal Card Gardna",
+  "type": "Pendulum Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "64014615",
+  "image_id": "64014615",
+  "name": "Pot of Acquisitiveness",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "56526564",
+  "image_id": "56526564",
+  "name": "Break Off Trap Hole",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "45430558",
+  "image_id": "45430558",
+  "name": "Gil Garth, Exterminator of the Sun God",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "80630522",
+  "image_id": "80630522",
+  "name": "Flower Cardian Paulownia",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "3560069",
+  "image_id": "3560069",
+  "name": "Latency",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "10612222",
+  "image_id": "10612222",
+  "name": "Yosenjus' Sword Sting",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "82777208",
+  "image_id": "82777208",
+  "name": "Icejade Acti",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "39752820",
+  "image_id": "39752820",
+  "name": "Lib the World Key Blademaster",
+  "type": "Link Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "94412545",
+  "image_id": "94412545",
+  "name": "Mechaleon",
+  "type": "Normal Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "59255742",
+  "image_id": "59255742",
+  "name": "Goyo Emperor",
+  "type": "Fusion Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "49122098",
+  "image_id": "49122098",
+  "name": "Spell Card \"Enemy Controller\"",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "47737087",
+  "image_id": "47737087",
+  "name": "Elemental HERO Rampart Blaster",
+  "type": "Fusion Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "9267769",
+  "image_id": "9267769",
+  "name": "Flashbang",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "94446564",
+  "image_id": "94446564",
+  "name": "Matching Outfits",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "66661678",
+  "image_id": "66661678",
+  "name": "Royal Knight of the Ice Barrier",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "72554862",
+  "image_id": "72554862",
+  "name": "War Rock Skyler",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "6276588",
+  "image_id": "6276588",
+  "name": "Karakuri Ninja mdl 919 \"Kuick\"",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "in"
+ },
+ {
+  "id": "18377261",
+  "image_id": "18377261",
+  "name": "Ha-Re the Sword Mikanko",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "3574681",
+  "image_id": "3574681",
+  "name": "Golden Rule",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "17214465",
+  "image_id": "17214465",
+  "name": "Maiden of the Aqua",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "22996376",
+  "image_id": "22996376",
+  "name": "Behemoth the King of All Animals",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "20240828",
+  "image_id": "20240828",
+  "name": "Decoy",
+  "type": "Normal Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "23603403",
+  "image_id": "23603403",
+  "name": "Raidraptor - Satellite Cannon Falcon",
+  "type": "XYZ Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "97973387",
+  "image_id": "97973387",
+  "name": "Droll Bird",
+  "type": "Normal Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "23617756",
+  "image_id": "23617756",
+  "name": "Exxod Fires of Rage",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "68477598",
+  "image_id": "68477598",
+  "name": "Pendulum Hole",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "61650133",
+  "image_id": "61650133",
+  "name": "Summoning Curse",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "66194206",
+  "image_id": "66194206",
+  "name": "Lightsworn Judgment",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "98427577",
+  "image_id": "98427577",
+  "name": "Scrap-Iron Scarecrow",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "60992364",
+  "image_id": "60992364",
+  "name": "ZW - Leo Arms",
+  "type": "XYZ Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "86750474",
+  "image_id": "86750474",
+  "name": "Trickstar Foxglove Witch",
+  "type": "Link Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "300302004",
+  "image_id": "300302004",
+  "name": "Digging for Gold",
+  "type": "Skill Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "93236220",
+  "image_id": "93236220",
+  "name": "World Legacy Clash",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "59242457",
+  "image_id": "59242457",
+  "name": "Exosisters Magnifica",
+  "type": "XYZ Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "29590752",
+  "image_id": "29590752",
+  "name": "Gladiator Beast Octavius",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "15291624",
+  "image_id": "15291624",
+  "name": "Thunder Dragon Colossus",
+  "type": "Fusion Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "74130411",
+  "image_id": "74130411",
+  "name": "Biofalcon",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "11234702",
+  "image_id": "11234702",
+  "name": "T.G. Screw Serpent",
+  "type": "Tuner Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "3987233",
+  "image_id": "3987233",
+  "name": "Missus Radiant",
+  "type": "Link Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "84769941",
+  "image_id": "84769941",
+  "name": "Super Anti-Kaiju War Machine Mecha-Dogoran",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "93504463",
+  "image_id": "93504463",
+  "name": "Evolutionary Bridge",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "21347668",
+  "image_id": "21347668",
+  "name": "Purrely Sleepy Memory",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "68246154",
+  "image_id": "68246154",
+  "name": "Magical Musketeer Doc",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "66436257",
+  "image_id": "66436257",
+  "name": "Volcanic Counter",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "33145233",
+  "image_id": "33145233",
+  "name": "Djinn Demolisher of Rituals",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "95784434",
+  "image_id": "95784434",
+  "name": "Molting Escape",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "99885917",
+  "image_id": "99885917",
+  "name": "Marincess Pascalus",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "56605802",
+  "image_id": "56605802",
+  "name": "Phantom Cricket",
+  "type": "Flip Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "93217231",
+  "image_id": "93217231",
+  "name": "Offering to the Snake Deity",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "22009013",
+  "image_id": "22009013",
+  "name": "Steelswarm Moth",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "66393507",
+  "image_id": "66393507",
+  "name": "X-Krawler Neurogos",
+  "type": "Link Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "66863374",
+  "image_id": "66863374",
+  "name": "Test Panther",
+  "type": "Link Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "8571567",
+  "image_id": "8571567",
+  "name": "Blackwing - Shamal the Sandstorm",
+  "type": "Tuner Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "81686058",
+  "image_id": "81686058",
+  "name": "Ill Witch",
+  "type": "Normal Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "6983839",
+  "image_id": "6983839",
+  "name": "Tornado Dragon",
+  "type": "XYZ Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "91011603",
+  "image_id": "91011603",
+  "name": "Nordic Smith Ivaldi",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "76232340",
+  "image_id": "76232340",
+  "name": "Sengenjin",
+  "type": "Normal Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "11827244",
+  "image_id": "11827244",
+  "name": "Magicalized Fusion",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "82321037",
+  "image_id": "82321037",
+  "name": "True King Bahrastos, the Fathomer",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "13532663",
+  "image_id": "13532663",
+  "name": "Dummy Golem",
+  "type": "Flip Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "32086564",
+  "image_id": "32086564",
+  "name": "Xyz Tribalrivals",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "12755462",
+  "image_id": "12755462",
+  "name": "Goblin Pothole Squad",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "31189536",
+  "image_id": "31189536",
+  "name": "Vampire Awakening",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "3244563",
+  "image_id": "3244563",
+  "name": "Shield Spear",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "8736823",
+  "image_id": "8736823",
+  "name": "Virtual World Hime - Nyannyan",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "27918365",
+  "image_id": "27918365",
+  "name": "World Legacy - \"World Crown\"",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "73355772",
+  "image_id": "73355772",
+  "name": "Dogmatika Fleurdelis, the Thunderbolt",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "88204302",
+  "image_id": "88204302",
+  "name": "Speed Recovery",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "15180041",
+  "image_id": "15180041",
+  "name": "Silent Swordsman",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "8602351",
+  "image_id": "8602351",
+  "name": "Reptilianne Echidna",
+  "type": "Link Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "90743290",
+  "image_id": "90743290",
+  "name": "Hermit of Prophecy",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "75652080",
+  "image_id": "75652080",
+  "name": "Double Cyclone",
+  "type": "Spell Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "26057276",
+  "image_id": "26057276",
+  "name": "Satellarknight Betelgeuse",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "13364097",
+  "image_id": "13364097",
+  "name": "Virtual World Gate - Chuche",
+  "type": "Trap Card",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "67282505",
+  "image_id": "67282505",
+  "name": "Mitsu the Insect Ninja",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "23331401",
+  "image_id": "23331401",
+  "name": "Data Token",
+  "type": "Token",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "70187958",
+  "image_id": "70187958",
+  "name": "Dark Desertapir",
+  "type": "Effect Monster",
+  "split": "val",
+  "role": "out"
+ },
+ {
+  "id": "37991342",
+  "image_id": "37991342",
+  "name": "Qliphort Helix",
+  "type": "Pendulum Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "37620434",
+  "image_id": "37620434",
+  "name": "Shadow Tamer",
+  "type": "Flip Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "58092907",
+  "image_id": "58092907",
+  "name": "Performapal Celestial Magician",
+  "type": "Pendulum Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "44710391",
+  "image_id": "44710391",
+  "name": "Earthbound Geoglyph",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "67113830",
+  "image_id": "67113830",
+  "name": "Ghost of a Grudge",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "50810455",
+  "image_id": "50810455",
+  "name": "Tri-Brigade Kerass",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "16509093",
+  "image_id": "16509093",
+  "name": "Royal Keeper",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "71417170",
+  "image_id": "71417170",
+  "name": "Defenders Intersect",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "19974890",
+  "image_id": "19974890",
+  "name": "Bunch of Beast Bodies",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "79757784",
+  "image_id": "79757784",
+  "name": "Tamtam the Melodious Diva",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "50527144",
+  "image_id": "50527144",
+  "name": "Ghostrick Vanish",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "5253985",
+  "image_id": "5253985",
+  "name": "Soul Crossing",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "64664373",
+  "image_id": "64664373",
+  "name": "Metaltronus",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "336601",
+  "image_id": "336601",
+  "name": "Moon Gardna",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "22076135",
+  "image_id": "22076135",
+  "name": "Mermail Abyssturge",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "68396778",
+  "image_id": "68396778",
+  "name": "Faustian Bargain",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "13090893",
+  "image_id": "13090893",
+  "name": "Grid Sweeper",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "12612470",
+  "image_id": "12612470",
+  "name": "Procession of the Tea Jar",
+  "type": "Tuner Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "95288024",
+  "image_id": "95288024",
+  "name": "Sky Dragon",
+  "type": "Normal Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "30741503",
+  "image_id": "30741503",
+  "name": "Galatea, the Orcust Automaton",
+  "type": "Link Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "88931417",
+  "image_id": "88931417",
+  "name": "Gatling Ogre",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "39590415",
+  "image_id": "39590415",
+  "name": "Reindsurm Amurusa",
+  "type": "Ritual Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "51916853",
+  "image_id": "51916853",
+  "name": "Magical Hound",
+  "type": "Tuner Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "17382973",
+  "image_id": "17382973",
+  "name": "Prank-Kids Dodo-Doodle-Doo",
+  "type": "Link Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "15094540",
+  "image_id": "15094540",
+  "name": "Goblin Biker Grand Crisis",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "5494820",
+  "image_id": "5494820",
+  "name": "Cyclon Laser",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "61912252",
+  "image_id": "61912252",
+  "name": "Infinitrack Trencher",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "35098357",
+  "image_id": "35098357",
+  "name": "Witchcrafter Confusion Confession",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "98696958",
+  "image_id": "98696958",
+  "name": "Dark Corridor",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "90312154",
+  "image_id": "90312154",
+  "name": "Fallen Sanctuary",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "51993760",
+  "image_id": "51993760",
+  "name": "Dark Spirit of Banishment",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "66384688",
+  "image_id": "66384688",
+  "name": "Majespecter Orthrus - Nue",
+  "type": "Link Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "40028305",
+  "image_id": "40028305",
+  "name": "Superheavy Samurai Soulclaw",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "74875003",
+  "image_id": "74875003",
+  "name": "Ra's Disciple",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "17412721",
+  "image_id": "17412721",
+  "name": "Elder Entity Norden",
+  "type": "Fusion Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "96055137",
+  "image_id": "96055137",
+  "name": "Infernoid Sjette",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "1498449",
+  "image_id": "1498449",
+  "name": "Dracotail Faimena",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "35552985",
+  "image_id": "35552985",
+  "name": "Fiendsmith's Sanct",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "90444325",
+  "image_id": "90444325",
+  "name": "Megalith Hagith",
+  "type": "Ritual Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "56495147",
+  "image_id": "56495147",
+  "name": "Swordsoul of Taia",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "80352158",
+  "image_id": "80352158",
+  "name": "Magnet Reverse",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "91420202",
+  "image_id": "91420202",
+  "name": "Avendread Savior",
+  "type": "Link Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "12580477",
+  "image_id": "12580477",
+  "name": "Raigeki",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "47150851",
+  "image_id": "47150851",
+  "name": "Guardian Grarl",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "100461001",
+  "image_id": "100461001",
+  "name": "Buster Blader, the Breaker of Limits",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "35112613",
+  "image_id": "35112613",
+  "name": "Kuriphoton",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "18482591",
+  "image_id": "18482591",
+  "name": "Warlock of the Ice Barrier",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "44265115",
+  "image_id": "44265115",
+  "name": "Brain Controller",
+  "type": "Tuner Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "83980492",
+  "image_id": "83980492",
+  "name": "Dragong",
+  "type": "Pendulum Normal Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "10071456",
+  "image_id": "10071456",
+  "name": "Protector of the Throne",
+  "type": "Normal Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "53503015",
+  "image_id": "53503015",
+  "name": "Frozen Rose",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "55063751",
+  "image_id": "55063751",
+  "name": "Gameciel, the Sea Turtle Kaiju",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "66699781",
+  "image_id": "66699781",
+  "name": "Chaos Mirage Dragon",
+  "type": "Tuner Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "38409239",
+  "image_id": "38409239",
+  "name": "Ghoti Cosmos",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "52145422",
+  "image_id": "52145422",
+  "name": "Graydle Dragon",
+  "type": "Synchro Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "31044787",
+  "image_id": "31044787",
+  "name": "Ferret Flames",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "86676862",
+  "image_id": "86676862",
+  "name": "Evil HERO Malicious Fiend",
+  "type": "Fusion Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "40680521",
+  "image_id": "40680521",
+  "name": "Mamonaka the Vaylantz United",
+  "type": "Pendulum Effect Fusion Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "49267971",
+  "image_id": "49267971",
+  "name": "Blind Spot Strike",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "13722870",
+  "image_id": "13722870",
+  "name": "Dark Flare Knight",
+  "type": "Fusion Monster",
+  "split": "test",
+  "role": "in"
+ },
+ {
+  "id": "9201964",
+  "image_id": "9201964",
+  "name": "D - Fortune",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "78391364",
+  "image_id": "78391364",
+  "name": "Superheavy Samurai Scales",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "28450915",
+  "image_id": "28450915",
+  "name": "Invader from Another Dimension",
+  "type": "Normal Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "13604200",
+  "image_id": "13604200",
+  "name": "Sage's Stone",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "36562627",
+  "image_id": "36562627",
+  "name": "Second Coin Toss",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "34290067",
+  "image_id": "34290067",
+  "name": "Corroding Shark",
+  "type": "Normal Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "46412900",
+  "image_id": "46412900",
+  "name": "Volcanic Emperor",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "1834107",
+  "image_id": "1834107",
+  "name": "Wattcine",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "34830502",
+  "image_id": "34830502",
+  "name": "Ultimate Insect LV5",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "57566760",
+  "image_id": "57566760",
+  "name": "Uzuhime the Manifested Mikanko",
+  "type": "XYZ Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "27533198",
+  "image_id": "27533198",
+  "name": "Triangle Ecstasy Harpie Lady Sisters",
+  "type": "Fusion Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "53461122",
+  "image_id": "53461122",
+  "name": "Earth Effigy",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "66604523",
+  "image_id": "66604523",
+  "name": "Xyz Reversal",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "55610595",
+  "image_id": "55610595",
+  "name": "Blackwing - Pinaki the Waxing Moon",
+  "type": "Tuner Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "80453041",
+  "image_id": "80453041",
+  "name": "Phantom of Yubel",
+  "type": "Fusion Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "37364101",
+  "image_id": "37364101",
+  "name": "Stoic Challenge",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "92065772",
+  "image_id": "92065772",
+  "name": "Numbing Grub in the Ice Barrier",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "26495087",
+  "image_id": "26495087",
+  "name": "Vampire Lady",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "74055055",
+  "image_id": "74055055",
+  "name": "Oil",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "42671152",
+  "image_id": "42671152",
+  "name": "Malus Token",
+  "type": "Token",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "37412656",
+  "image_id": "37412656",
+  "name": "Hero Blast",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "38478224",
+  "image_id": "38478224",
+  "name": "Reindsurm Gigalovendra",
+  "type": "Ritual Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "26311506",
+  "image_id": "26311506",
+  "name": "The Legendary Insect Queen",
+  "type": "Fusion Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "300103002",
+  "image_id": "300103002",
+  "name": "Spell Proof Armor",
+  "type": "Skill Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "62714453",
+  "image_id": "62714453",
+  "name": "Ursarctic Polar Star",
+  "type": "Synchro Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "74665150",
+  "image_id": "74665150",
+  "name": "Decode Talker Integration",
+  "type": "Link Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "78552773",
+  "image_id": "78552773",
+  "name": "Supay",
+  "type": "Tuner Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "9748752",
+  "image_id": "9748752",
+  "name": "Caius the Shadow Monarch",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "20011655",
+  "image_id": "20011655",
+  "name": "Beast of Talwar - The Sword Summit",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "67724379",
+  "image_id": "67724379",
+  "name": "Koumori Dragon",
+  "type": "Normal Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "23220863",
+  "image_id": "23220863",
+  "name": "Magical Cavalry of Cxulub",
+  "type": "Pendulum Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "6218704",
+  "image_id": "6218704",
+  "name": "Odd-Eyes Arcray Dragon",
+  "type": "Pendulum Effect Fusion Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "82828051",
+  "image_id": "82828051",
+  "name": "Earthquake",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "35311929",
+  "image_id": "35311929",
+  "name": "Fengli the Soldrapom",
+  "type": "Tuner Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "87844926",
+  "image_id": "87844926",
+  "name": "Soul Levy",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "2525268",
+  "image_id": "2525268",
+  "name": "Defender, the Magical Knight",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "43114901",
+  "image_id": "43114901",
+  "name": "Gem-Knight Sardonyx",
+  "type": "Gemini Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "35834119",
+  "image_id": "35834119",
+  "name": "Fish Lamp",
+  "type": "Synchro Tuner Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "10992251",
+  "image_id": "10992251",
+  "name": "Gradius",
+  "type": "Normal Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "94381039",
+  "image_id": "94381039",
+  "name": "Celestia, Lightsworn Angel",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "89628781",
+  "image_id": "89628781",
+  "name": "Ninjitsu Art of Decoy",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "44175358",
+  "image_id": "44175358",
+  "name": "Splitting Planarian",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "90555947",
+  "image_id": "90555947",
+  "name": "Naturia Gaiastrio",
+  "type": "Fusion Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "93983867",
+  "image_id": "93983867",
+  "name": "Trick Box",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "25407643",
+  "image_id": "25407643",
+  "name": "Secret Sanctuary of the Spellcasters",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "59581480",
+  "image_id": "59581480",
+  "name": "Elfnote Tinia",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "41456841",
+  "image_id": "41456841",
+  "name": "Metamorphosed Insect Queen",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "65801012",
+  "image_id": "65801012",
+  "name": "Cynet Fusion",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "60811211",
+  "image_id": "60811211",
+  "name": "Trirealm Rift Darkness",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "59128241",
+  "image_id": "59128241",
+  "name": "King of Beasts, Risen from the Valley of Flames",
+  "type": "Link Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "36121917",
+  "image_id": "36121917",
+  "name": "Monster Egg",
+  "type": "Normal Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "94212438",
+  "image_id": "94212438",
+  "name": "Destiny Board",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "53981499",
+  "image_id": "53981499",
+  "name": "Mighty Warrior",
+  "type": "Synchro Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "97843505",
+  "image_id": "97843505",
+  "name": "Djinn the Watcher of the Wind",
+  "type": "Normal Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "54082269",
+  "image_id": "54082269",
+  "name": "Blackwing Full Armor Master",
+  "type": "Synchro Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "32617464",
+  "image_id": "32617464",
+  "name": "Tri-Gate Wizard",
+  "type": "Link Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "17954937",
+  "image_id": "17954937",
+  "name": "Mitsurugi Great Purification",
+  "type": "Trap Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "21702241",
+  "image_id": "21702241",
+  "name": "Vengeful Servant",
+  "type": "Spell Card",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "48995978",
+  "image_id": "48995978",
+  "name": "Number 88: Gimmick Puppet of Leo",
+  "type": "XYZ Monster",
+  "split": "test",
+  "role": "out"
+ },
+ {
+  "id": "77406972",
+  "image_id": "77406972",
+  "name": "Giltia the D. Knight - Soul Spear",
+  "type": "Effect Monster",
+  "split": "test",
+  "role": "out"
+ }
+]

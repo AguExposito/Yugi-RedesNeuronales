@@ -1,0 +1,62 @@
+[
+  {
+    "Configuracion": "Euclidiana (L2) + Norm L2",
+    "Top-1 Test (%)": 96.67,
+    "Top-5 Test (%)": 99.17,
+    "F1 Umbral Test (%)": 89.96,
+    "Precision Umbral (%)": 94.5,
+    "Recall Umbral (%)": 85.83,
+    "Umbral Calibrado Val": 0.6871,
+    "Latencia (ms/query)": 0.067
+  },
+  {
+    "Configuracion": "Coseno (1 - cos) + Norm L2",
+    "Top-1 Test (%)": 96.67,
+    "Top-5 Test (%)": 99.17,
+    "F1 Umbral Test (%)": 89.96,
+    "Precision Umbral (%)": 94.5,
+    "Recall Umbral (%)": 85.83,
+    "Umbral Calibrado Val": 0.2361,
+    "Latencia (ms/query)": 0.132
+  },
+  {
+    "Configuracion": "Manhattan (L1) + Norm L2",
+    "Top-1 Test (%)": 97.5,
+    "Top-5 Test (%)": 99.17,
+    "F1 Umbral Test (%)": 89.47,
+    "Precision Umbral (%)": 94.44,
+    "Recall Umbral (%)": 85.0,
+    "Umbral Calibrado Val": 6.2051,
+    "Latencia (ms/query)": 0.058
+  },
+  {
+    "Configuracion": "Chebyshev (L-inf) + Norm L2",
+    "Top-1 Test (%)": 93.33,
+    "Top-5 Test (%)": 96.67,
+    "F1 Umbral Test (%)": 84.3,
+    "Precision Umbral (%)": 91.26,
+    "Recall Umbral (%)": 78.33,
+    "Umbral Calibrado Val": 0.1651,
+    "Latencia (ms/query)": 0.07
+  },
+  {
+    "Configuracion": "Euclidiana (L2) SIN Norm L2",
+    "Top-1 Test (%)": 94.17,
+    "Top-5 Test (%)": 98.33,
+    "F1 Umbral Test (%)": 71.43,
+    "Precision Umbral (%)": 60.34,
+    "Recall Umbral (%)": 87.5,
+    "Umbral Calibrado Val": 3.4678,
+    "Latencia (ms/query)": 0.073
+  },
+  {
+    "Configuracion": "Manhattan (L1) SIN Norm L2",
+    "Top-1 Test (%)": 92.5,
+    "Top-5 Test (%)": 98.33,
+    "F1 Umbral Test (%)": 70.05,
+    "Precision Umbral (%)": 78.35,
+    "Recall Umbral (%)": 63.33,
+    "Umbral Calibrado Val": 25.9629,
+    "Latencia (ms/query)": 0.062
+  }
+]

@@ -78,15 +78,17 @@ pip install -r requirements.txt
 # 2. Descargar el dataset (subset de 800 cartas por defecto; --max-cards 0 = todas)
 python data/cards_downloader.py --max-cards 800
 
+# 2.5 Armar conjuntos independientes de Validación y Test (cartas no vistas + no-cartas)
+python dev/build_eval_sets.py
+
 # 3. Entrenar el modelo (guarda artifacts/model.pt)
-#    Usa batch-hard mining + augmentación tipo foto (mesa/perspectiva/blur).
-#    En el log deben aparecer "tripletas activas" > 0% (si quedan en 0%, no aprende).
+#    Monitorea Train Loss, Val Loss y Val Top-1/Top-5 por época (U1/8 y U1/9).
 python dev/train.py --epochs 12 --batch-size 32 --workers 0
 
-# 4. Construir la galería + calibrar umbral de rechazo (guarda artifacts/gallery.pt)
+# 4. Construir la galería + calibrar dinámicamente el umbral en Validación (guarda artifacts/gallery.pt)
 python dev/build_gallery.py
 
-# 5. (Opcional) Evaluar top-1 / top-5 y rechazo de no-cartas
+# 5. Evaluar Top-1 / Top-5 en identidades no vistas de Test y precisión vs. umbral
 python dev/evaluate.py
 
 # 6. Levantar la aplicación web
