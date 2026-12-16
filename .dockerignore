@@ -9,6 +9,8 @@ __pycache__/
 env/
 venv/
 presentacion/
+estudio/
+data/eval_sets/
 guia_*.md
 GUIA_*.md
 pautas*.pdf

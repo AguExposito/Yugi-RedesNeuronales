@@ -1,5 +1,7 @@
 # Trabajo Integrador — Reconocimiento de Cartas Yu-Gi-Oh!
 
+> **App desplegada online:** https://knyaman-yugioh-card-identifier.hf.space (Space en Hugging Face: https://huggingface.co/spaces/knyaman/yugioh-card-identifier)
+
 Sistema completo (back-end + front-end) que identifica cartas de Yu-Gi-Oh! a partir de una
 foto, usando una **red siamesa con Triplet Loss** que aprende *embeddings* de cartas y las
 reconoce por **búsqueda por similitud** (vecino más cercano), tal como se describe en la

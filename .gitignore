@@ -17,6 +17,7 @@ ENV/
 # Material de Presentación, Guías de Estudio y Pautas de Evaluación
 # ==============================================================================
 presentacion/
+estudio/
 GUIA_CONCEPTOS_REDES_NEURONALES.md
 guia_defensa_preguntas_ppt.md
 pautas evaluación.pdf

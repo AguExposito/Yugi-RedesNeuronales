@@ -1062,7 +1062,6 @@ button:disabled {
   height: 100%;
   object-fit: cover;
   display: block;
-  transform: scaleX(-1);
 }
 
 #multi-overlay-canvas {

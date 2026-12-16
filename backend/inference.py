@@ -16,6 +16,7 @@ Mejoras de distancias y umbral:
   promediar embeddings en caliente, usando artifacts/val_calibration_cache.pt.
 """
 
+import os
 import sys
 import threading
 import time
@@ -49,7 +50,11 @@ class CardIdentifier:
     """Carga modelo + galeria UNA sola vez y responde consultas."""
 
     def __init__(self):
-        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        forced_device = os.environ.get("YUGI_DEVICE")
+        if forced_device:
+            self.device = torch.device(forced_device)
+        else:
+            self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
         self.lock = threading.Lock()
 
         # --- Modelo entrenado (dev/train.py) ---
