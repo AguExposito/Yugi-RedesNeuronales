@@ -34,21 +34,17 @@ class DetectedCard:
 
 
 def order_quad_points(pts: np.ndarray) -> np.ndarray:
-    """Ordena 4 puntos 2D en sentido horario: [top-left, top-right, bottom-right, bottom-left]."""
+    """Ordena 4 puntos 2D en sentido horario: [top-left, top-right, bottom-right, bottom-left].
+
+    Usa el angulo polar respecto al centroide para evitar puntos duplicados o
+    poligonos cruzados cuando la carta esta rotada cerca de 45 grados.
+    """
     pts = pts.reshape(4, 2).astype("float32")
-    rect = np.zeros((4, 2), dtype="float32")
-
-    # Top-left tiene la menor suma (x + y), bottom-right tiene la mayor suma
-    s = pts.sum(axis=1)
-    rect[0] = pts[np.argmin(s)]
-    rect[2] = pts[np.argmax(s)]
-
-    # Top-right tiene la menor diferencia (y - x), bottom-left la mayor diferencia
-    diff = np.diff(pts, axis=1)
-    rect[1] = pts[np.argmin(diff)]
-    rect[3] = pts[np.argmax(diff)]
-
-    return rect
+    center = pts.mean(axis=0)
+    angles = np.arctan2(pts[:, 1] - center[1], pts[:, 0] - center[0])
+    ordered = pts[np.argsort(angles)]
+    tl_idx = int(np.argmin(ordered.sum(axis=1)))
+    return np.roll(ordered, -tl_idx, axis=0).astype("float32")
 
 
 class CardDetector:

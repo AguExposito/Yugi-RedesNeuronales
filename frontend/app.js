@@ -203,7 +203,8 @@ function guideRectInVideo() {
   const vh = video.videoHeight || 0;
   if (vw === 0 || vh === 0) return { x: 0, y: 0, w: 0, h: 0 };
 
-  const guideH = vh * 0.8;
+  const { scale, cw, ch } = getVideoRenderBox(video);
+  const guideH = (ch > 0 && scale > 0) ? (ch * 0.8) / scale : vh * 0.8;
   const guideW = guideH * CARD_ASPECT;
   const x = (vw - guideW) / 2;
   const y = (vh - guideH) / 2;
@@ -812,6 +813,7 @@ let multiStream = null;
 let multiSessionId = 0;
 let isMultiScanning = false;
 let multiIntervalId = null;
+let lastMultiOverlayState = null;
 
 function isMultiCameraStreaming() {
   if (multiMode.hidden || !multiStream || !multiVideo.srcObject) return false;
@@ -846,8 +848,10 @@ async function startMultiCamera() {
     }
 
     multiStream = stream;
+    multiVideo.removeAttribute("poster");
     multiVideo.srcObject = multiStream;
     await multiVideo.play();
+    clearMultiOverlay();
 
     setMultiBadge("scanning", "Cámara activa (Mesa completa)");
     setStatus("Enfocá la mesa o tapete con una o más cartas.");
@@ -888,19 +892,26 @@ function setMultiBadge(state, text) {
 }
 
 function syncMultiOverlaySize() {
-  if (!multiVideo.clientWidth || !multiVideo.clientHeight) return;
-  multiOverlayCanvas.width = multiVideo.clientWidth;
-  multiOverlayCanvas.height = multiVideo.clientHeight;
+  const rect = multiVideo.getBoundingClientRect();
+  const w = Math.round(rect.width || multiVideo.clientWidth);
+  const h = Math.round(rect.height || multiVideo.clientHeight);
+  if (!w || !h) return;
+  if (multiOverlayCanvas.width !== w || multiOverlayCanvas.height !== h) {
+    multiOverlayCanvas.width = w;
+    multiOverlayCanvas.height = h;
+  }
 }
 
 function clearMultiOverlay() {
+  lastMultiOverlayState = null;
   const ctx = multiOverlayCanvas.getContext("2d");
   ctx.clearRect(0, 0, multiOverlayCanvas.width, multiOverlayCanvas.height);
 }
 
 function getVideoRenderBox(videoEl) {
-  const cw = videoEl.clientWidth;
-  const ch = videoEl.clientHeight;
+  const rect = videoEl.getBoundingClientRect();
+  const cw = Math.round(rect.width || videoEl.clientWidth);
+  const ch = Math.round(rect.height || videoEl.clientHeight);
   const vw = videoEl.videoWidth || cw;
   const vh = videoEl.videoHeight || ch;
 
@@ -911,6 +922,20 @@ function getVideoRenderBox(videoEl) {
   const offsetX = (cw - rw) / 2;
   const offsetY = (ch - rh) / 2;
 
+  return { scale, offsetX, offsetY, cw, ch, vw, vh };
+}
+
+function getStaticImageRenderBox(imgEl) {
+  const rect = multiVideo.getBoundingClientRect();
+  const cw = Math.round(rect.width || multiVideo.clientWidth);
+  const ch = Math.round(rect.height || multiVideo.clientHeight);
+  const vw = imgEl.naturalWidth || imgEl.width || cw;
+  const vh = imgEl.naturalHeight || imgEl.height || ch;
+  const scale = Math.max(cw / vw, ch / vh);
+  const rw = vw * scale;
+  const rh = vh * scale;
+  const offsetX = (cw - rw) / 2;
+  const offsetY = (ch - rh) / 2;
   return { scale, offsetX, offsetY, cw, ch, vw, vh };
 }
 
@@ -1046,19 +1071,12 @@ async function executeMultiScanWithBlob(blob, customImageSource = null) {
     renderMultiResults(data);
 
     // Calcular metricas de renderizado si se paso una imagen estatica en vez de video
-    let metrics = null;
-    if (customImageSource) {
-      const cw = multiVideo.clientWidth;
-      const ch = multiVideo.clientHeight;
-      const vw = customImageSource.naturalWidth || customImageSource.width || cw;
-      const vh = customImageSource.naturalHeight || customImageSource.height || ch;
-      const scale = Math.max(cw / vw, ch / vh);
-      const rw = vw * scale;
-      const rh = vh * scale;
-      const offsetX = (cw - rw) / 2;
-      const offsetY = (ch - rh) / 2;
-      metrics = { scale, offsetX, offsetY, cw, ch, vw, vh };
-    }
+    const metrics = customImageSource ? getStaticImageRenderBox(customImageSource) : null;
+    lastMultiOverlayState = {
+      matches: data.matches,
+      detectedCards: data.detected_cards,
+      customImageSource,
+    };
 
     drawMultiOverlay(data.matches, data.detected_cards, metrics);
 
@@ -1125,8 +1143,9 @@ async function loadStaticImageIntoMultiView(imgUrlOrBlob) {
   img.src = URL.createObjectURL(blob);
   await img.decode();
 
-  // Pausar video y renderizar la imagen fija en el overlay
+  // Limpiar stream previo y mostrar la imagen fija en el poster del contenedor
   multiVideo.poster = img.src;
+  multiVideo.load();
   syncMultiOverlaySize();
 
   await executeMultiScanWithBlob(blob, img);
@@ -1250,5 +1269,15 @@ document.querySelectorAll(".sample-btn").forEach((btn) => {
 window.addEventListener("resize", () => {
   if (!multiMode.hidden) {
     syncMultiOverlaySize();
+    if (lastMultiOverlayState) {
+      const m = lastMultiOverlayState.customImageSource
+        ? getStaticImageRenderBox(lastMultiOverlayState.customImageSource)
+        : null;
+      drawMultiOverlay(
+        lastMultiOverlayState.matches,
+        lastMultiOverlayState.detectedCards,
+        m
+      );
+    }
   }
 });
